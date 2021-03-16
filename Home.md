@@ -6,5 +6,7 @@ Go [here](https://github.com/dhvitOP/Members-Plus-Discord-bot#how-to-install) <b
 Go [here](https://github.com/dhvitOP/Members-Plus-Discord-bot#faqs) <br >
 ## For support server
 Go [here](https://discord.gg/6KCGB3khvt) or dm 『𝐋𝐆Ƭ』 ⏤͟͟͞★ ⎝DHVIT_OP⎠ 𝓓𝓮𝓥『</>』#3759 <br >
+## For Security Reasons
+Go [here](https://github.com/dhvitOP/Members-Plus-Discord-bot/blob/master/SECURITY.md) <br >
 
 
